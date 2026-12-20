@@ -11,12 +11,12 @@
   <circle cx="770" cy="185" r="290" fill="url(#glow)"/>
 </g>
 <rect x=".5" y=".5" width="999" height="369" rx="20" stroke="#1e293b"/>
-<text x="60" y="62" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="4" fill="#38bdf8">WELCOME · SOO DHAWOW</text>
+<text x="60" y="62" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="4" fill="#38bdf8">WELCOME</text>
 <text x="60" y="140" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" fill="#f1f5f9">Ismail</text>
 <text x="60" y="210" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" fill="url(#tg)">Abdirahman</text>
-<text x="60" y="254" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#f1f5f9">Software Developer · ERP &amp; Financial Systems</text>
+<text x="60" y="254" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#f1f5f9">Software Developer</text>
 <text x="60" y="284" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">Building reliable, scalable and maintainable software</text>
-<text x="60" y="305" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">for real-world business operations.</text>
+<text x="60" y="305" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">for real world business operations.</text>
 <rect x="60" y="322" width="220" height="30" rx="15" fill="#052e22" stroke="#34d399" stroke-opacity=".6"/>
 <circle cx="80" cy="337" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
 <text x="94" y="341" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#34d399">Open to collaboration</text>
