@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ismail Abdirahman - Software Developer, ERP and Financial Systems" width="100%" />
+<img src="assets/hero.svg" alt="Ismail Abdirahman - Software Developer" width="100%" />
 
 <br/>
 
@@ -23,7 +23,7 @@
 
 <img src="assets/about-terminal.svg" alt="About Ismail" width="100%" />
 
-I'm a **Software Developer at Yiksi Ltd** with hands-on experience building and improving **ERP, financial and specialized reporting systems**. I work across frontend and backend, creating software that supports business operations, accounting workflows, financial reporting and system automation. I treat learning as part of the job, and right now that means system architecture, cloud and application security.
+I'm a **Software Developer at Yiksi** with hands-on experience building and improving **ERP, financial and specialized reporting systems**. I work across frontend and backend, creating software that supports business operations, accounting workflows, financial reporting and system automation. I treat learning as part of the job, and right now that means system architecture, cloud and application security.
 
 ## Featured work
 
